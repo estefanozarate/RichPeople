@@ -18,8 +18,6 @@ Sin embargo, la versión cínica está incompleta. Mucha gente adinerada no son 
 
 La conclusión útil es poseer algo, sobrevivir lo suficiente para tener varios intentos y desconfiar de cualquiera cuya riqueza provenga de enseñarte cómo hacerte rico.
 
-Voy a revisar qué muestra la investigación sobre la riqueza, para darte algo más que una opinión cínica del momento.
-
 La riqueza va a quien puede capturar valor, lo cual es distinto de crearlo o trabajar duro por ello. Hacerse rico suele significar poseer algo por lo que otras personas tienen que pagar o trabajar, en un lugar al que los competidores no pueden llegar fácilmente.
 
 La brecha es enorme. Según la estimación del economista William Nordhaus para el Estados Unidos de la posguerra, quien inventa algo que vale $100 para el mundo se queda en promedio con unos $2, y los clientes se llevan la mayor parte del resto. Las fortunas vienen de retener más que eso, mediante una patente, una red, una licencia o un terreno.
