@@ -1,6 +1,6 @@
 # Verdad oscura de como las personas ricas realmente se hacen ricas
 
-![PALO ALTO](https://img.rtve.es/n/16020167/?w=800)
+![PALO ALTO](https://img.rtve.es/n/16020167)
 
 La verdad más oscura, creo yo, es que hacerse rico tiene menos que ver con crear valor que con ocupar una posición que te permita capturarlo, muchas veces valor que crearon otras personas. Una enfermera brillante crea un valor enorme y no captura casi nada. Alguien que es dueño del terreno donde está el hospital puede hacer muy poco y capturar muchísimo.
 
