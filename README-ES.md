@@ -1,4 +1,4 @@
-# Dark truth about how rich people actually get rich
+# Verdad oscura de como las personas ricas realmente se hacen ricas
 
 ![PALO ALTO](https://img.rtve.es/n/16020167/?w=800)
 
